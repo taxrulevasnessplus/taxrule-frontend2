@@ -1,7 +1,7 @@
 // ==========================================
 // ส่วนที่ 1: การตั้งค่า (CONFIG) - ห้ามลบ
 // ==========================================
-const API_BASE = "https://taxproject-vaum.onrender.com";
+const API_BASE = "https://taxrule-backendv2.onrender.com";
 const subCategoriesByMain = {
     personal: [
         { value: "อุปการะเลี้ยงดูบิดามารดา", label: "อุปการะเลี้ยงดูบิดามารดา" },
